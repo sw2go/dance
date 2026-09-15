@@ -659,7 +659,23 @@ tips: [
   { title: "-", text: "" }
 ]
 },
-
+{
+head: { title: "HK9 25-26 Walzer", sub: "-" },
+feet:  "LF-F.svg",
+tips: [
+  { title: "Zählung", text: "-", url: "pOQPtUZQ-qxRVfpvz.html" },
+  { title: "-", text: "Pendel nach link 123 dann Pendel nach rechts 12 und auf 3 links vor in Rechtsdrehung" },
+  { title: "-", text: "dann links rückwärts ins Chasse" },
+  { title: "-", text: "dann mit linkem Fuss vor und in die Knie (Oberkörper nach links eindrehen)" },
+  { title: "-", text: "dann mit linkem Fuss zurück und in die andere Richtung Promenadehaltung (linker Fuss vorne und belasten)" },
+  { title: "-", text: "Zwischenspiel Swivel, rechter Fuss vor und belasten" },
+  { title: "-", text: "dann Linken belasten, dann Rechten (entlastet) hinziehen" },
+  { title: "Reef", text: "Rechts vor (1) auf Links hoch(2) dann rechts zurück(3)" },
+  { title: "Reef", text: "Links zurück (1) auf Rechts hoch(2) dann links vor(3)" },
+  { title: "-", text: "Chasse" },
+  { title: "-", text: "Abbremsen" },
+]
+},
 
 {
 head: { title: "Liebscher Bracht", sub: "" },
