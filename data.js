@@ -660,8 +660,24 @@ tips: [
 ]
 },
 {
-head: { title: "HK9 25-26 Walzer", sub: "-" },
+head: { title: "HK9 25-26 Cha Cha Cha", sub: "-" },
+feet:  "RF-R.svg",
+tips: [
+  { title: "Zählung", text: "-", url: "Z1aFi5J2-qxRVfpvz.html" },
+  { title: "-", text: "" }
+]
+},
+{
+head: { title: "HK9 25-26 Disco Fox", sub: "-" },
 feet:  "LF-F.svg",
+tips: [
+  { title: "Zählung", text: "-", url: "7EniM2Wd-qxRVfpvz.html" },
+  { title: "-", text: "" }
+]
+},
+{
+head: { title: "HK9 25-26 Englisch Walzer", sub: "-" },
+feet:  "RF-F.svg",
 tips: [
   { title: "Zählung", text: "-", url: "pOQPtUZQ-qxRVfpvz.html" },
   { title: "-", text: "Pendel nach link 123 dann Pendel nach rechts 12 und auf 3 links vor in Rechtsdrehung" },
@@ -676,7 +692,30 @@ tips: [
   { title: "-", text: "Abbremsen" },
 ]
 },
-
+{
+head: { title: "HK9 25-26 Jive", sub: "-" },
+feet:  "LF-B.svg",
+tips: [
+  { title: "Zählung", text: "-", url: "KrGRFGW7-qxRVfpvz.html" },
+  { title: "-", text: "" }
+]
+},
+{
+head: { title: "HK9 25-26 Quickstep", sub: "-" },
+feet:  "RF-F.svg",
+tips: [
+  { title: "Zählung", text: "-", url: "W126XMBY-qxRVfpvz.html" },
+  { title: "-", text: "-" }
+]
+},
+{
+head: { title: "HK9 25-26 Samba", sub: "-" },
+feet:  "LF-L.svg",
+tips: [
+  { title: "Zählung", text: "-", url: "rXxaMWUV-qxRVfpvz.html" },
+  { title: "-", text: "-" }
+]
+},
 {
 head: { title: "Liebscher Bracht", sub: "" },
 feet:  "LF-L.svg",
